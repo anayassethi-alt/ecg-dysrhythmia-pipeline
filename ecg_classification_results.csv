@@ -1,0 +1,6 @@
+record_name,duration_sec,num_beats,mean_hr_bpm,mean_rr_ms,sdnn_ms,rmssd_ms,rr_cv,pvc_count,predicted_rhythm
+Strip A (Normal Baseline),9.997222222222222,12,75.3,797.2,16.8,14.8,0.021,0,Normal Sinus Rhythm
+Strip B (Bradycardia),9.997222222222222,8,57.0,1052.0,375.1,508.9,0.357,1,Sinus Bradycardia (< 60 BPM)
+Strip C (Tachycardia),9.997222222222222,20,129.7,462.6,19.3,26.7,0.042,0,Sinus Tachycardia (> 100 BPM)
+Strip D (Atrial Fibrillation),9.997222222222222,14,87.8,683.8,160.2,207.6,0.234,0,Atrial Fibrillation (Irregularly Irregular)
+Strip E (Ectopic PVCs),9.997222222222222,12,75.0,800.0,224.0,388.0,0.28,2,Normal Sinus Rhythm
